@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white dark:bg-gray-900 text-gray-800 dark:text-white transition-colors duration-300;
+  font-family: 'Inter', sans-serif;
+}
+.animate-blob-slow { animation: blobMove1 22s infinite alternate; }
+.animate-blob-med { animation: blobMove2 18s infinite alternate; }
+@keyframes blobMove1 {
+  0% { transform: translate(0,0) scale(1.0);}
+  100% { transform: translate(44px,32px) scale(1.06);}
+}
+@keyframes blobMove2 {
+  0% { transform: translate(0,0) scale(1.0);}
+  100% { transform: translate(-20px,-40px) scale(1.03);}
+}
+@keyframes floaty {
+  0% { transform: translateY(0);}
+  100% { transform: translateY(-12px);}
+}
+
+
